@@ -3,6 +3,7 @@
 | App | What it does |
 | --- | --- |
 | **[Minibar](https://github.com/iiiPingo/minibar)** | One window to install, update and run all of them. Start here. |
+| [Blend](https://github.com/iiiPingo/blend) | Video player and editor (beta) |
 | [Echoa](https://github.com/iiiPingo/echoa) | Volume mixer for the tray |
 | [Fizz](https://github.com/iiiPingo/fizz) | In-game performance overlay |
 | [Juice](https://github.com/iiiPingo/juice) | Battery levels of wireless devices |
